@@ -1,0 +1,44 @@
+<!-- Schlagworttafel ist für die Arbeit mit KI um passenden Kontekt mitzuteilen-->
+
+<signal-modul-typestript>
+    <!--
+        Schritt 1: Signal-Modul für TypeScript implementieren
+        Wir entwickeln jetzt die Verbindung zwischen deinem Raspberry Pi und Signal. Das Modul wird vollständig in submodules/signal/ gekapselt und verwendet signal-cli über JSON-RPC.
+
+        Unser Ziel ist eine wiederverwendbare Schnittstelle:
+
+        Signal-Verbindung starten und beenden.
+
+        Eingehende Nachrichten empfangen.
+
+        Textnachrichten versenden.
+
+        Nachrichtenereignisse an andere Module weitergeben.
+
+        RPC-Aufrufe parallel verwalten.
+
+        Verbindungsfehler erkennen.
+
+        Architekturentscheidung: signal-cli läuft als separater Prozess. TypeScript kommuniziert über stdin und stdout. Dadurch brauchen wir keinen zusätzlichen REST-Server und keinen öffentlich erreichbaren Netzwerkport.
+
+        1. Verzeichnisstruktur
+        Wir erweitern dein bestehendes Projekt:
+
+
+        text
+        signal-bot/
+        │
+        ├── submodules/
+        │   └── signal/
+        │       ├── index.ts
+        │       ├── client.ts
+        │       └── receiver.ts
+        │
+        ├── data/
+        ├── logs/
+        ├── index.ts
+        ├── config.json
+        ├── package.json
+        └── tsconfig.json
+    -->
+</signal-modul-typestript>
