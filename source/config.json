@@ -1,0 +1,23 @@
+{
+  "signal": {
+    "account": "+49DEINE_NUMMER"
+  },
+  "bot": {
+    "name": "Signal Assistant",
+    "autoReply": true,
+    "cooldownSeconds": 3600
+  },
+  "ocr": {
+    "enabled": true,
+    "languages": "deu+eng",
+    "maxTextLength": 3000
+  },
+  "database": {
+    "path": "./03_data/signal.db"
+  },
+  "paths": {
+    "attachments": "./data/attachments",
+    "documents": "./data/documents",
+    "logs": "./logs"
+  }
+}
