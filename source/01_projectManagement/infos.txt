@@ -5,7 +5,8 @@ typescript
 # Quelle
 https://github.com/AsamK/signal-cli/wiki/Quickstart
  - in Java und rust geschrieben
-
+https://github.com/AsamK/signal-cli/tree/master
+ - GraalVM native build 
  https://www.heise.de/news/Signal-auch-ohne-Telefonnummer-simple-Migration-zwischen-iOS-und-Android-11468888.html
   - Signal ohne Telefonnummer
   
