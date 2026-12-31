@@ -20,15 +20,21 @@ echo "Der Scheiss dauert übel lang aufm Pie"
 npm install dotenv better-sqlite3
   
 
-'Hier weiter'
-'----------------------------------------'
-npm install --save-dev \
+
+'npm install --save-dev \
   typescript \
   tsx \
   @types/node \
   @types/better-sqlite3
-
+  '
+  
+'Als Einzelskripte ausgeführt'
+npm install --save-dev \typescript
+npm install --save-dev \tsx
+npm install --save-dev \@types/node
+npm install --save-dev \@types/better-sqlite3
 sudo apt install default-jre -y
+udo apt autoremove
 
 # Signal installieren
 ## https://github.com/AsamK/signal-cli/releases/latest
@@ -37,5 +43,8 @@ VERSION=$(curl -Ls -o /dev/null -w %{url_effective} https://github.com/AsamK/sig
 curl -L -O https://github.com/AsamK/signal-cli/releases/download/v"${VERSION}"/signal-cli-"${VERSION}"-Linux-native.tar.gz
 sudo tar xf signal-cli-"${VERSION}"-Linux-native.tar.gz -C /opt
 sudo ln -sf /opt/signal-cli /usr/local/bin/
+
+'Hier weiter'
+'----------------------------------------'
 
 '
