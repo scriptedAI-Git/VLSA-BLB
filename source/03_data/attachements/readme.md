@@ -1,0 +1,1 @@
+No use yet. Attachements werden hier ggf. zwischengespeichert. Aber final analysierte Files werden auf dem Raspie zentral abgelegt
