@@ -1,3 +1,7 @@
 htop
 
 typescript
+
+# Quelle
+https://github.com/AsamK/signal-cli/wiki/Quickstart
+ - in Java und rust geschrieben
