@@ -4,4 +4,6 @@ typescript
 
 # Quelle
 https://github.com/AsamK/signal-cli/wiki/Quickstart
+https://github.com/AsamK/signal-cli/tree/master
+GraalVM native build 
  - in Java und rust geschrieben
