@@ -1,21 +1,34 @@
 # installation Abhängigkeiten
 sudo apt update
 
+echo "installing nodejs, npm, tesseract-ocr, tesseract-ocr-deu, tesseract-ocr-eng"
+
 sudo apt install -y \
   nodejs \
   npm \
   tesseract-ocr \
   tesseract-ocr-deu \
-  tesseract-ocr-eng \
-  sqlite3
-  
-npm install dotenv better-sqlite3
+  tesseract-ocr-eng
 
+echo "installing sqlite3"
+
+sudo apt install sqlite3 -y
+
+sudo apt install build-essential python3
+
+echo "Der Scheiss dauert übel lang aufm Pie"
+npm install dotenv better-sqlite3
+  
+
+'Hier weiter'
+'----------------------------------------'
 npm install --save-dev \
   typescript \
   tsx \
   @types/node \
   @types/better-sqlite3
+
+sudo apt install default-jre -y
 
 # Signal installieren
 ## https://github.com/AsamK/signal-cli/releases/latest
@@ -24,3 +37,5 @@ VERSION=$(curl -Ls -o /dev/null -w %{url_effective} https://github.com/AsamK/sig
 curl -L -O https://github.com/AsamK/signal-cli/releases/download/v"${VERSION}"/signal-cli-"${VERSION}"-Linux-native.tar.gz
 sudo tar xf signal-cli-"${VERSION}"-Linux-native.tar.gz -C /opt
 sudo ln -sf /opt/signal-cli /usr/local/bin/
+
+'
