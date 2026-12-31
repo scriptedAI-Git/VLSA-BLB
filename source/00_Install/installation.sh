@@ -44,7 +44,18 @@ curl -L -O https://github.com/AsamK/signal-cli/releases/download/v"${VERSION}"/s
 sudo tar xf signal-cli-"${VERSION}"-Linux-native.tar.gz -C /opt
 sudo ln -sf /opt/signal-cli /usr/local/bin/
 
-'Hier weiter'
-'----------------------------------------'
+'JRE installieren'
+# https://github.com/asamk/signal-cli/wiki/quickstart
+sudo apt-get install openjdk-25-jre
 
+'Hier weiter'
+'----------------------------------------
+wie installiere ich eine Datei / Wie unzp?
+https://github.com/AsamK/signal-cli/releases
+/home/daneub/Downloads/signal-cli-0.14.11.tar.gz
+
+Download the Linux signal-cli .tar.gz release, then extract it with tar -xzf signal-cli-VERSION.tar.gz; replace VERSION with the release number in the filename. To install it under /opt, use sudo tar -xzf signal-cli-VERSION.tar.gz -C
 '
+
+
+
