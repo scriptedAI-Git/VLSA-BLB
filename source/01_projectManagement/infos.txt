@@ -23,3 +23,9 @@ VSCode Copilot abschalten
                 "github.copilot.renameSuggestions.triggerAutomatically": false,
                 "chat.commandCenter.enabled": false,
                 "chat.agent.enabled": false
+                
+                
+Installation JRE - Output
+Get:1 http://deb.debian.org/debian trixie/main arm64 libatk-wrapper-java all 0.40.0-3 [63.4 kB]
+Get:2 http://deb.debian.org/debian trixie/main arm64 libatk-wrapper-java-jni arm64 0.40.0-3+b3 [48.7 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security/main arm64 openjdk-25-jre-headless arm64 25.0.5.1+2-1~deb13u1 [52.3 MB]
